@@ -1,0 +1,17 @@
+{
+  "applications": {
+    "web": {
+      "basePath": "/",
+      "development": {
+        "url": "http://localhost:3000"
+      }
+    },
+    "docs": {
+      "basePath": "/docs",
+      "assetPrefix": "docs-static",
+      "development": {
+        "url": "http://localhost:3001"
+      }
+    }
+  }
+}
